@@ -1,0 +1,13 @@
+# Data runtime bus pesan — tidak pernah masuk repo
+prototype/agents.json
+prototype/bus_data.json
+prototype/__pycache__/
+*.pyc
+
+# Rahasia dan lingkungan lokal
+.env
+*.token
+*secret*
+
+# Paket rilis dibuat lokal
+*.zip
