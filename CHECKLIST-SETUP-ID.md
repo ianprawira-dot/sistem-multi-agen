@@ -22,13 +22,11 @@ Diurutkan dari yang paling membuka jalan. Cosmo mengerjakan sisanya.
 
 ## Tindakan Ian (sekali saja)
 
-- [ ] Buat **dua** repo GitHub private kosong dan beri akses ke
-      aplikasi GitHub Muse (pola yang sama seperti repo
-      simular-box-overflow): (1) `sistem-multi-agen` untuk
-      blueprint replikasi yang dibagikan ke tim, (2)
-      `papan-kerja-agen` untuk operasional private. Cosmo tidak
-      bisa membuat repo baru di akun Ian; Cosmo yang mengisi
-      keduanya setelah akses diberikan.
+- [x] Buat **dua** repo GitHub private kosong dan beri akses ke
+      aplikasi GitHub Muse — selesai 4 Des 2026: Ian membuat
+      `sistem-multi-agen` dan `papan-kerja-agen`, Cosmo mengisi
+      keduanya (blueprint commit `8d2b52ce`, papan kerja commit
+      `576852da`, keduanya terverifikasi baca-balik).
 - [ ] Pasang Linux di T480 mengikuti `HOMELAB-T480-ID.md`
       (USB installer, kabel LAN, centang OpenSSH), login pertama,
       lalu kabari Cosmo — Cosmo memasang Tailscale, update firmware
